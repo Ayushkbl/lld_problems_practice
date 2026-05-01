@@ -1,0 +1,16 @@
+Logics to be implemented
+
+- ParkingSpot -> Different sizes of prakingspot to hold different sizes of vehicles
+- ParkingManager -> To manage the free spots and used spots. Park and unpark
+- Vehicle -> Different types of vehicle with there defined size of parking spot
+            required
+- Ticket -> Tickets will be issued for every vehicle, duration of parking, fare will
+            be calculated on exit
+- FareStrategy -> Different types of strategy to calculate Fares
+- FareCalculator -> To calculate fare depending on the Strategy selected
+- ParkingLot -> Has enterVehicle and exitVehicle logic, takes vehicle as input and 
+                works with ParkingManager to allocate spot and FareCalculator to 
+                calculate fare, and issues ticket for each vehicle
+
+
+
